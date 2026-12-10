@@ -3,5 +3,4 @@ public class BalanceService {
     public double getBalance( String accId) {
         return balance;
     }
-
 }
